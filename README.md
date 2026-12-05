@@ -30,6 +30,10 @@ echo "============================"
 rm -rf hardware/xiaomi/aidl/touch hardware/xiaomi/packages/EsimSwitcher
 ```
 
+```bash
+git clone -b lineage-24.0 https://github.com/LineageOS/android_packages_apps_EuiccPolicy packages/apps/EuiccPolicy
+```
+
 
 ## Clone HALs for SM6225
 
