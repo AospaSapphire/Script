@@ -27,8 +27,7 @@ echo "============================"
 ```
 
 ```bash
-rm -rf hardware/xiaomi/aidl/touch
-hardware/xiaomi/packages/EsimSwitcher
+rm -rf hardware/xiaomi/aidl/touch hardware/xiaomi/packages/EsimSwitcher
 ```
 
 
