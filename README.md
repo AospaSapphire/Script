@@ -26,6 +26,12 @@ echo "Device Trees cloned successfully"
 echo "============================"
 ```
 
+```bash
+rm -rf hardware/xiaomi/aidl/touch
+hardware/xiaomi/packages/EsimSwitcher
+```
+
+
 ## Clone HALs for SM6225
 
 ```bash
