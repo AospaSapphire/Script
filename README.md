@@ -35,10 +35,9 @@ git clone -b lineage-24.0 https://github.com/LineageOS/android_packages_apps_Eui
 ```
 
 ```bash
-ROOT=~/aospa
 KEY='vendor\.qti\.data\.qmsservice\.IQmsService'
-COMMON=$ROOT/device/qcom/common/sepolicy/generic/vendor/common/vndservice_contexts
-DEVICE=$ROOT/device/xiaomi/sapphire/sepolicy/vendor/vndservice_contexts
+COMMON=device/qcom/common/sepolicy/generic/vendor/common/vndservice_contexts
+DEVICE=device/xiaomi/sapphire/sepolicy/vendor/vndservice_contexts
 RE="^[[:space:]]*${KEY}[[:space:]]"
 
 if grep -Eq "$RE" "$DEVICE"; then
