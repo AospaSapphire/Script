@@ -34,6 +34,22 @@ rm -rf hardware/xiaomi/aidl/touch hardware/xiaomi/packages/EsimSwitcher
 git clone -b lineage-24.0 https://github.com/LineageOS/android_packages_apps_EuiccPolicy packages/apps/EuiccPolicy
 ```
 
+```bash
+ROOT=~/aospa
+KEY='vendor\.qti\.data\.qmsservice\.IQmsService'
+COMMON=$ROOT/device/qcom/common/sepolicy/generic/vendor/common/vndservice_contexts
+DEVICE=$ROOT/device/xiaomi/sapphire/sepolicy/vendor/vndservice_contexts
+RE="^[[:space:]]*${KEY}[[:space:]]"
+
+if grep -Eq "$RE" "$DEVICE"; then
+  sed -i -E "/$RE/ s|^|# |" "$COMMON" && echo "[OK] qcom common: da comment (hoac da comment san)"
+  cat "$COMMON" "$DEVICE" | awk '!/^[[:space:]]*#/ && NF {print $1}' | sort | uniq -d | sed 's/^/[TRUNG] /'
+else
+  echo "[!] Device tree khong co IQmsService, khong sua gi"
+fi
+head -1 "$COMMON"
+```
+
 
 ## Clone HALs for SM6225
 
